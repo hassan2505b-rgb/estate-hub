@@ -5,9 +5,7 @@
 declare(strict_types=1);
 
 date_default_timezone_set('Asia/Kolkata');
-
-define('APP_NAM
-E', 'Estate Hub');
+define('APP_NAME', 'Estate Hub');
 define('APP_TAGLINE', 'Luxury Real Estate, Quietly Done');
 
 define('DB_HOST', 'localhost');
